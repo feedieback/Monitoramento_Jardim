@@ -141,7 +141,7 @@ Todos os dados são enviados para a nuvem e exibidos em um dashboard web em temp
 ## 👨‍💻 Autor
 
 **Victor Augusto de Oliveira**  
-📧 victoroliveira8555@gmail.com
+📧 contatovictor.dev855@gmail.com
 
 ---
 
